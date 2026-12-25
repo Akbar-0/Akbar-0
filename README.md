@@ -1,6 +1,6 @@
 # Akbar Shah Zar
 
-I design tiny circuits that barely use any power. I'm an electrical engineering student at [NUST](https://nust.edu.pk) in Islamabad, training in analog and mixed-signal chip design at the NUST Chip Design Centre.
+I design tiny circuits that barely use any power. I'm an electrical engineering student at SEECS, [NUST](https://nust.edu.pk) Islamabad, training in analog and mixed-signal chip design at the NUST Chip Design Centre.
 
 **Portfolio:** https://akbar-0.github.io (or [with the technical details open](https://akbar-0.github.io/?technical))
 
