@@ -1,11 +1,23 @@
-- 👋 Hi, I’m Akbar Shah Zar!
-- 🌱 Currently, I’m pursuing a Bachelor's degree in Electrical Engineering from [NUST](https://nust.edu.pk).
-- 👀 I have a keen interest in Microelectronics, Computer Architecture, Assembly, and high-level programming.
-- 💞 I'm eager to collaborate on projects related to Web, App, and Embedded System Development.
-- 📫 Feel free to reach out via [Email](mailto:amughal.bee23seecs@seecs.edu.pk) or [LinkedIn](https://linkedin.com/in/akbar-shah-zar).
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I once programmed a simple operating system in C just for the challenge! Check it out here: [Akbar-0/FOP-project](https://github.com/Akbar-0/FOP-project).
-<!---
-Akbar-0/Akbar-0 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Akbar Shah Zar
+
+I design tiny circuits that barely use any power. I'm an electrical engineering student at [NUST](https://nust.edu.pk) in Islamabad, training in analog and mixed-signal chip design at the NUST Chip Design Centre.
+
+**Portfolio:** https://akbar-0.github.io (or [with the technical details open](https://akbar-0.github.io/?technical))
+
+### Working on
+
+- **Ultra-low-power relaxation oscillator** (final year project): an on-chip clock in 65 nm CMOS. It runs at 24.82 kHz on 205 nW in schematic simulation; layout is still to come.
+
+### Earlier projects
+
+- **Two-stage OTA** in 65 nm: about 60 dB of gain and 115 MHz bandwidth after layout, on 353.4 µW
+- **Sub-GHz amplifier** in 45 nm: 20 dB of gain into a 50 Ω load
+- **[cosmOS](https://github.com/Akbar-0/FOP-project)**: a console program in C that plays the part of an operating system
+
+### Tools
+
+Cadence Virtuoso, Spectre, Verilog, C/C++, Python, STM32, ESP32, FreeRTOS, KiCad, MATLAB
+
+### Contact
+
+[Email](mailto:akbarshahzar@gmail.com) or [LinkedIn](https://linkedin.com/in/akbar-shah-zar)
