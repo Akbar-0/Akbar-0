@@ -1,0 +1,28 @@
+name: Sign the chip
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: sign
+jobs:
+  sign:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'Sign the chip')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Add the signatures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --state open --limit 200 --json number,title,author > /tmp/issues.json
+          python3 sign.py /tmp/issues.json > /tmp/done.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add signatures.svg signers.json
+          git diff --cached --quiet || { git commit -m "Add signatures" && git push; }
+          while read -r n; do
+            gh issue close "$n" --comment "Signed! Your block is on the chip now. It can take a few minutes to show up."
+          done < /tmp/done.txt
