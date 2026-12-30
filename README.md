@@ -11,6 +11,10 @@ I design tiny circuits that barely use any power. I study electrical engineering
 - 💬 **Ask me about:** analog circuits, circuit boards, embedded C and AVR assembly
 - 👾 **Fun fact:** I wrote [cosmOS](https://github.com/Akbar-0/FOP-project), a pretend operating system in C
 
+<a href="https://akbar-0.github.io/#clock"><img src="scope.svg" width="100%" alt="A scope screen: two buckets fill in turn, and the clock ticks each time they swap"></a>
+
+My clock, the simple version: two buckets take turns to fill, and every swap is a tick.
+
 ### Things I've built
 
 - **Two-stage amplifier for faint signals:** about 60 dB of gain and 115 MHz of bandwidth, on 353.4 µW
@@ -25,3 +29,15 @@ I design tiny circuits that barely use any power. I study electrical engineering
 <a href="https://github.com/HamzaAlZuhair"><img src="https://github.com/HamzaAlZuhair.png?size=144" width="72" height="72" alt="Hamza" title="Hamza"></a>
 <a href="https://github.com/MHB-0"><img src="https://github.com/MHB-0.png?size=144" width="72" height="72" alt="MHB-0" title="MHB-0"></a>
 <a href="https://github.com/shawaizhaider"><img src="https://github.com/shawaizhaider.png?size=144" width="72" height="72" alt="Shawaiz Haider" title="Shawaiz Haider"></a>
+
+### Sign my chip
+
+Chip designers used to hide tiny drawings and initials in their chips. On this one, you can leave yours.
+
+<a href="https://github.com/Akbar-0/Akbar-0/issues/new?title=Sign+the+chip&body=Just+press+the+submit+button.+Your+block+is+added+by+itself+in+a+few+minutes."><img src="signatures.svg" width="100%" alt="A chip signed by visitors. Press it to add your name."></a>
+
+**[Add your signature](https://github.com/Akbar-0/Akbar-0/issues/new?title=Sign+the+chip&body=Just+press+the+submit+button.+Your+block+is+added+by+itself+in+a+few+minutes.)**: press submit, and your block appears by itself. Or just say hi with a follow:
+
+[![Follow](https://img.shields.io/github/followers/Akbar-0?label=Follow&style=social)](https://github.com/Akbar-0)
+
+<img src="trace.svg" width="100%" alt="">
